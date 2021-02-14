@@ -39,6 +39,8 @@ Here we list and describe the major systems and pieces of the game, and approxim
 
 ## Other
 * Achievements
+* Mod support
+* Randomizer mode
 
 # Thematics
 A strange and magical place has appeared out of nowhere! Our intrepid protagonists are tasked with going in and figuring out what it is and why it's here. On the way, they'll meet other people (both inhabitants and fellow adventurers), fight monsters, and unravel mysteries!
