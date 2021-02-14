@@ -1,4 +1,5 @@
 Here we list and describe the major systems and pieces of the game, and approximately how they should fit together.
+This list is very much still a work in progress, and many of these systems/ideas could be cut. However, making something simple and coherent isn't the goal. Dogfooding is more important.
 
 # Mechanics
 ## World
