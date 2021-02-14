@@ -40,7 +40,6 @@ This list is very much still a work in progress, and many of these systems/ideas
 
 ## Other
 * Achievements
-* Mod support
 * Randomizer mode
 
 # Thematics
