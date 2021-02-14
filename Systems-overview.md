@@ -7,6 +7,10 @@ Here we list and describe the major systems and pieces of the game, and approxim
 
 ## Combat
 * 3AP (5AP?) system for actions
+  * Move 2 tiles for one point (total battlefield diameter of about 8 hexes)
+  * In general, attacks cost 2 points
+  * Large attacks cost all 3
+  * Utility abilities and tricks cost 1 or 2 points
 * Hex grid-based combat
   * Edge cover (edges of tiles can be marked as cover)
   * Height tiers (different hexes can be at different heights, edges between heights can be either walls or ramps)
