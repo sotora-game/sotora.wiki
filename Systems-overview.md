@@ -3,7 +3,10 @@ Here we list and describe the major systems and pieces of the game, and approxim
 # Mechanics
 ## World
 * Time in combat is it's own scene
-* Overworld???
+* The overworld connects all the scenes together
+  * Characters can move around freely (but there are walls)
+  * Character enter scenes by entering trigger areas, or by interacting with certain objects (like doors)
+  * Open question: Do NPCs and other interactable objects live on the overworld (like persona), or or those in their own scenes (like final fantasy)?
 
 ## Combat
 * 3AP (5AP?) system for actions
